@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciar Usuários</title>
+
+    <link rel="stylesheet" href="../assents/css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="../users/users.html">Usuários</a></li>
+                <li><a href="products.html" class="active">Produtos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="product-management">
+            <h1>Gerenciamento de Produtos</h1>
+
+            <div class="form-container">
+                <h2>Adicionar Novo Produto</h2>
+                <form id="product-form">
+
+                    <div class="input-group">
+                        <label for="titulo">Título:</label>
+                        <input type="text" id="titulo" required minlength="3" maxlength="50"
+                            placeholder="Ex: Perfume X">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="marca">Marca:</label>
+                        <input type="text" id="marca" required minlength="3" maxlength="50" placeholder="Ex: Chanel">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="categoria">Categoria:</label>
+                        <input type="text" id="categoria" required minlength="3" maxlength="50"
+                            placeholder="Ex: Fragrâncias">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="preco">Preço:</label>
+                        <input type="number" id="preco" required min="0.01" max="119.99" step="0.01"
+                            placeholder="Ex: 99.90">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="descricao">Descrição:</label>
+                        <input type="text" id="descricao" required minlength="3" maxlength="50"
+                            placeholder="Detalhes do produto...">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="foto">URL da Foto (Opcional):</label>
+                        <input type="url" id="foto" placeholder="http://...">
+                    </div>
+
+                    <button type="submit">Cadastrar Produto</button>
+                </form>
+            </div>
+
+            <div class="list-container">
+                <h2>Lista de Produtos</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Foto</th>
+                            <th>Título</th>
+                            <th>Marca / Categoria</th>
+                            <th>Preço</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody id="products-list">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <script src="products.js"></script>
+</body>
+
+</html>

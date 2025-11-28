@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciar Usuários</title>
+    
+    <link rel="stylesheet" href="../assents/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="users.html" class="active">Usuários</a></li>
+                <li><a href="../products/products.html">Produtos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="user-management">
+            <h1>Gerenciamento de Usuários</h1>
+
+            <div class="form-container">
+                <h2>Adicionar Novo Usuário</h2>
+                <form id="user-form">
+                    <div class="input-group">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" required minlength="3" maxlength="50" placeholder="Ex: João">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="sobrenome">Sobrenome:</label>
+                        <input type="text" id="sobrenome" required minlength="3" maxlength="50" placeholder="Ex: Silva">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" required placeholder="usuario@email.com">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="idade">Idade:</label>
+                        <input type="number" id="idade" required min="1" max="119" placeholder="Ex: 25">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="foto">URL da Foto (Opcional):</label>
+                        <input type="url" id="foto" placeholder="http://...">
+                    </div>
+
+                    <button type="submit">Cadastrar Usuário</button>
+                </form>
+            </div>
+
+            <div class="list-container">
+                <h2>Lista de Usuários Cadastrados</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Foto</th>
+                            <th>Nome Completo</th>
+                            <th>Email</th>
+                            <th>Idade</th>
+                            <th>Ações</th> </tr>
+                    </thead>
+                    <tbody id="users-list">
+                        </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Loja do Desafio</p>
+    </footer>
+
+    <script src="users.js"></script>
+</body>
+</html>
